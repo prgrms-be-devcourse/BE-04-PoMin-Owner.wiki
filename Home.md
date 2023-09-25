@@ -1,1 +1,2 @@
-Welcome to the BE-04-PoMin-Owner wiki!
+## PoMin-Owner
+Pomin 사장님 github wiki 입니다
